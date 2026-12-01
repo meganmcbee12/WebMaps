@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://www.fire.ca.gov/incidents",
-  "fetchedAt": "2026-11-29T21:57:46.827Z",
+  "fetchedAt": "2026-12-01T05:16:16.772Z",
   "reportingPeriod": "Statewide figures as reported by CAL FIRE",
   "metrics": {
-    "emergencyResponses": 558749,
-    "wildfires": 6594,
-    "acresBurned": 339688,
+    "emergencyResponses": 571141,
+    "wildfires": 6634,
+    "acresBurned": 339702,
     "fatalities": 3,
     "structuresDestroyed": 177
   }
